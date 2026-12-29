@@ -1,3 +1,6 @@
+[![DACH-DocuGuard Enterprise CI/CE Gate](https://github.com/Prabu1301/DACH-DocuGuard-Enterprise/actions/workflows/ci_ce.yml/badge.svg)](https://github.com/Prabu1301/DACH-DocuGuard-Enterprise/actions)
+
+
 \# DACH-DocuGuard Enterprise (v1)
 
 &nbsp;
