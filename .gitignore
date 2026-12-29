@@ -1,0 +1,5 @@
+﻿*.gdoc
+desktop.ini
+__pycache__/
+.pytest_cache/
+*.pyc
